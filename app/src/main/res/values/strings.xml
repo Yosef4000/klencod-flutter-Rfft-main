@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">رفيق الطالب</string>
+    <string name="app_subtitle">منصتك التعليمية الشاملة</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_subjects">المواد</string>
+    <string name="nav_lectures">المحاضرات</string>
+    <string name="nav_exams">الامتحانات</string>
+    <string name="nav_account">حسابي</string>
+
+    <!-- Home -->
+    <string name="welcome_default">مرحباً بك في رفيق الطالب</string>
+    <string name="welcome_named">مرحباً، %1$s</string>
+    <string name="search_hint_global">ابحث في المواد، المحاضرات، الملخصات، الامتحانات...</string>
+    <string name="section_subjects">المواد الدراسية</string>
+    <string name="section_latest_lectures">أحدث المحاضرات</string>
+    <string name="section_upcoming_exams">الامتحانات القادمة</string>
+    <string name="shortcut_quizzes">الاختبارات التفاعلية</string>
+    <string name="shortcut_quizzes_sub">اختبر معلوماتك وتابع تقدمك</string>
+    <string name="shortcut_summaries">الملخصات</string>
+    <string name="shortcut_favorites">المفضلة</string>
+    <string name="view_all">عرض الكل</string>
+
+    <!-- Empty States -->
+    <string name="empty_subjects_title">لا توجد مواد دراسية حالياً</string>
+    <string name="empty_subjects_desc">يمكن للمسؤول إضافة المواد الدراسية من لوحة الإدارة لتظهر هنا مباشرة.</string>
+    <string name="empty_lectures_title">لا توجد محاضرات حالياً</string>
+    <string name="empty_lectures_desc">لم تتم إضافة أي محاضرات بعد. أضف محاضرات جديدة مع ملفات PDF من لوحة المسؤول.</string>
+    <string name="empty_summaries_title">لا توجد ملخصات حالياً</string>
+    <string name="empty_summaries_desc">ستظهر الملخصات الدراسية المرتبطة بالمواد هنا فور إضافتها.</string>
+    <string name="empty_exams_title">لا توجد امتحانات مجدولة حالياً</string>
+    <string name="empty_exams_desc">عند إضافة مواعيد الامتحانات من لوحة الإدارة ستُرتب هنا زمنياً.</string>
+    <string name="empty_quizzes_title">لا توجد اختبارات تفاعلية حالياً</string>
+    <string name="empty_quizzes_desc">يمكن إنشاء اختبارات وإضافة أسئلة اختيار من متعدد وصح أو خطأ من لوحة المسؤول.</string>
+    <string name="empty_favorites_title">قائمة المفضلة فارغة</string>
+    <string name="empty_favorites_desc">اضغط على أيقونة القلب في أي محاضرة أو ملخص لحفظه للوصول السريع.</string>
+    <string name="empty_downloads_title">لا توجد ملفات محفوظة دون إنترنت</string>
+    <string name="empty_downloads_desc">احفظ المحاضرات والملخصات لتصفحها في أي وقت دون اتصال.</string>
+    <string name="empty_results_title">لا توجد نتائج اختبارات سابقة</string>
+    <string name="empty_results_desc">أكمل اختباراً تفاعلياً واحداً على الأقل لعرض إحصائيات تقدمك هنا.</string>
+
+    <!-- Common Actions -->
+    <string name="action_open_pdf">فتح PDF</string>
+    <string name="action_save_offline">حفظ دون إنترنت</string>
+    <string name="action_saved_offline">محفوظ</string>
+    <string name="action_export_pdf">تنزيل نسخة</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_add">إضافة</string>
+    <string name="go_to_admin">الانتقال إلى لوحة المسؤول</string>
+</resources>

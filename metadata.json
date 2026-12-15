@@ -1,0 +1,6 @@
+{
+  "name": "رفيق الطالب",
+  "description": "منصة تعليمية للطلاب لإدارة المواد الدراسية والمحاضرات والملخصات وجداول الامتحانات والاختبارات التفاعلية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
